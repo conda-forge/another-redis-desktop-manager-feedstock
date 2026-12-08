@@ -1,6 +1,6 @@
 context:
   name: another-redis-desktop-manager
-  version: "1.7.1"
+  version: "1.7.6"
 
 package:
   name: ${{ name }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://github.com/qishibo/AnotherRedisDesktopManager/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 6b7ab6d4b918c7d353fcf1f49fbc608ff8d052086e352b974ba1e7b7d814fdbb
+  sha256: fed084438e9819060be67b91aa0136b5bdab90944b45da1d9782140174680ae1
   patches:
     # The upstream app self-updates by downloading new release binaries
     # from GitHub; updates should go through conda instead.
